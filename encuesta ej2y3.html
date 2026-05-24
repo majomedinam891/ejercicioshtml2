@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2 y 3 - Encuesta Tecnológica</title>
+</head>
+<body>
+ 
+  <h1>Encuesta Tecnológica</h1>
+  <p>Los campos marcados con * son obligatorios.</p>
+ 
+  <form>
+ 
+    <p>
+      <label for="nombre">Nombre: *</label><br>
+      <input type="text" id="nombre" name="nombre" required minlength="3">
+    </p>
+ 
+    <p>
+      <label for="correo">Correo electrónico: *</label><br>
+      <input type="email" id="correo" name="correo" required>
+    </p>
+ 
+    <p>Género: *<br>
+      <input type="radio" name="genero" value="masculino" required> Masculino<br>
+      <input type="radio" name="genero" value="femenino"> Femenino<br>
+      <input type="radio" name="genero" value="otro"> Otro<br>
+      <input type="radio" name="genero" value="prefiero_no_decir"> Prefiero no decir
+    </p>
+ 
+    <p>Intereses tecnológicos:<br>
+      <input type="checkbox" name="interes" value="programacion"> Programación<br>
+      <input type="checkbox" name="interes" value="ia"> Inteligencia Artificial<br>
+      <input type="checkbox" name="interes" value="ciberseguridad"> Ciberseguridad<br>
+      <input type="checkbox" name="interes" value="redes"> Redes<br>
+      <input type="checkbox" name="interes" value="diseno"> Diseño UX/UI<br>
+      <input type="checkbox" name="interes" value="datos"> Ciencia de Datos
+    </p>
+ 
+    <p>
+      <label for="ciudad">Ciudad: *</label><br>
+      <select id="ciudad" name="ciudad" required>
+        <option value="">-- Seleccione su ciudad --</option>
+        <option>Bogotá</option>
+        <option>Medellín</option>
+        <option>Cali</option>
+        <option>Barranquilla</option>
+        <option>Cartagena</option>
+        <option>Bucaramanga</option>
+        <option>Otra</option>
+      </select>
+    </p>
+ 
+    <p>
+      <label for="comentarios">Comentarios:</label><br>
+      <textarea id="comentarios" name="comentarios" rows="4" cols="40" minlength="10"></textarea>
+    </p>
+ 
+    <p>
+      <input type="submit" value="Enviar encuesta">
+      <input type="reset" value="Limpiar">
+    </p>
+ 
+  </form>
+ 
+</body>
+</html>
